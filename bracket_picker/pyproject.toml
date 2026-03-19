@@ -1,0 +1,19 @@
+[project]
+name = "bracket-picker"
+version = "0.1.0"
+description = "Analytics-driven NCAA-style bracket model and picker application."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "plotly>=5.24",
+  "streamlit>=1.43",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

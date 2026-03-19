@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.streamlit/
+data/saved_brackets/
+data/model_pick_snapshots/
+streamlit.err.log
+streamlit.out.log
